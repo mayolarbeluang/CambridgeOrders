@@ -154,3 +154,10 @@ class Shopfront:
         a = wait_for_element(self.driver,*self.basket_icon_button)
         b =a.text
         return print(b)
+    #-------------------------------------------------------------------------------------------------------------------
+    shopfront_title = (By.XPATH, "//h1[normalize-space()='Dummy Shopfront']")
+
+    def verify_shopfront_title(self):
+        a = wait_for_element(self.driver, *self.shopfront_title)
+        return a.is_displayed()
+
