@@ -1,0 +1,74 @@
+[
+    {
+        "name": "6 Practice Advanced Trainer Audio CDs (3)",
+        "sku": "2700018502",
+        "priceIncTax": 47.7,
+        "priceExTax": 47.7,
+        "id": 6947114,
+        "model": "Purchase"
+    },
+    {
+        "name": "Cambridge English Empower Upper Intermediate Student's Interactive eBook with Online Assessment and Practice, and Online Workbook",
+        "sku": "2800300108",
+        "priceIncTax": 123.45,
+        "priceExTax": 123.45,
+        "id": 6947113,
+        "model": "ebook"
+    },
+    {
+        "name": "Physical Product 1",
+        "sku": "533221024",
+        "priceIncTax": 33.0,
+        "priceExTax": 33.0,
+        "id": 6912735,
+        "model": "Purchase"
+    },
+    {
+        "name": "Free Product 1",
+        "sku": "1043110924",
+        "priceIncTax": 0.0,
+        "priceExTax": 0.0,
+        "id": 6912710,
+        "model": "Gratis"
+    },
+    {
+        "name": "Test Product 1",
+        "sku": "2800485415",
+        "priceIncTax": 22.0,
+        "priceExTax": 22.0,
+        "id": 6908858,
+        "model": "Purchase"
+    },
+    {
+        "name": "Bookable Product 1",
+        "sku": "2800485414",
+        "priceIncTax": 23.0,
+        "priceExTax": 23.0,
+        "id": 6908760,
+        "model": "Purchase"
+    },
+    {
+        "name": "Test & Train A2 Key for Schools Self-Study",
+        "sku": "2800483274",
+        "priceIncTax": 18.0,
+        "priceExTax": 18.0,
+        "id": 2505953,
+        "model": "Purchase"
+    },
+    {
+        "name": "Test & Train C1 Advanced Self-Study",
+        "sku": "2800473984",
+        "priceIncTax": 21.3,
+        "priceExTax": 21.3,
+        "id": 881096,
+        "model": "Purchase"
+    },
+    {
+        "name": "Test & Train B2 First Self-Study",
+        "sku": "2800475402",
+        "priceIncTax": 15.0,
+        "priceExTax": 15.0,
+        "id": 881053,
+        "model": "Purchase"
+    }
+]
